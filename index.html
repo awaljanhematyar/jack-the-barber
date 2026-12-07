@@ -340,22 +340,16 @@
 
   <section id="prices" aria-labelledby="prices-h">
     <div class="sec-head reveal"><span class="sec-num">03</span><h2 id="prices-h">Services <span class="gold">&amp; prices</span></h2></div>
-    <p class="sec-sub reveal">Tap a service to book it on WhatsApp. Prices are confirmed in the shop — ask Jack and he'll tell you before you sit down.</p>
+    <p class="sec-sub reveal">Jack's price list. Tap a service to book it on WhatsApp.</p>
     <div class="pricelist reveal">
-      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20skin%20fade.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">
-        <span class="svc">Skin fade<small>High, mid or low — your call</small></span><span class="dots"></span><span class="price">Ask in shop</span><span class="go" aria-hidden="true">›</span>
+      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20normal%20shave%20(KSh%201%2C000)." target="_blank" rel="noopener">
+        <span class="svc">Normal shave</span><span class="dots"></span><span class="price">KSh 1,000</span><span class="go" aria-hidden="true">›</span>
       </a>
-      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20classic%20haircut.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">
-        <span class="svc">Classic haircut<small>Cut, shape and finish</small></span><span class="dots"></span><span class="price">Ask in shop</span><span class="go" aria-hidden="true">›</span>
+      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20shave%20with%20black%20dye%20(KSh%202%2C000)." target="_blank" rel="noopener">
+        <span class="svc">Shave with black dye</span><span class="dots"></span><span class="price">KSh 2,000</span><span class="go" aria-hidden="true">›</span>
       </a>
-      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20line-up.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">
-        <span class="svc">Line-up / shape-up<small>Hairline and edges, sharpened</small></span><span class="dots"></span><span class="price">Ask in shop</span><span class="go" aria-hidden="true">›</span>
-      </a>
-      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20beard%20trim.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">
-        <span class="svc">Beard trim &amp; shape<small>Trimmed and lined clean</small></span><span class="dots"></span><span class="price">Ask in shop</span><span class="go" aria-hidden="true">›</span>
-      </a>
-      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20haircut%20and%20beard%20trim.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">
-        <span class="svc">Haircut + beard<small>The full works, one sitting</small></span><span class="dots"></span><span class="price">Ask in shop</span><span class="go" aria-hidden="true">›</span>
+      <a class="price-row" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20coloured%20dye%20plus%20shave%20(KSh%205%2C000)." target="_blank" rel="noopener">
+        <span class="svc">Coloured dye plus shave</span><span class="dots"></span><span class="price">KSh 5,000</span><span class="go" aria-hidden="true">›</span>
       </a>
     </div>
   </section>
@@ -392,10 +386,10 @@
       </div>
       <div class="card reveal">
         <h3>Opening hours</h3>
-        <p class="big">To be confirmed by the owner</p>
-        <p>Send a WhatsApp message to check today's hours before you come.</p>
+        <p class="big">7:30 am – 9:30 pm</p>
+        <p>Opens at 7:30 in the morning and closes at 9:30 at night. Message Jack to book your time.</p>
         <div class="actions">
-          <a class="mini-btn" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20what%20are%20your%20opening%20hours%20today%3F" target="_blank" rel="noopener">Ask about today's hours ›</a>
+          <a class="mini-btn" href="https://wa.me/254796856591?text=Hi%20Jack%2C%20I%27d%20like%20to%20book%20a%20shave." target="_blank" rel="noopener">Book your time ›</a>
         </div>
       </div>
     </div>
@@ -451,7 +445,7 @@
   document.getElementById("marquee-track").innerHTML = half + half;
 
   /* ---------- booking builder ---------- */
-  var services = ["Skin fade","Classic haircut","Line-up / shape-up","Beard trim & shape","Haircut + beard"];
+  var services = ["Normal shave","Shave with black dye","Coloured dye plus shave"];
   var whens = ["Today","Tomorrow","This weekend","Morning","Afternoon","Evening"];
   var chosen = { service: services[0], when: whens[0] };
   var preview = document.getElementById("preview-text");
@@ -459,7 +453,7 @@
 
   function bookingMessage(){
     return "Hi Jack, I'd like to book a " + chosen.service.toLowerCase() +
-           " (" + chosen.when.toLowerCase() + "). Is a chair free? Please confirm the time and price.";
+           " (" + chosen.when.toLowerCase() + "). Is a chair free? Please confirm the time.";
   }
   function refreshBooking(){
     var msg = bookingMessage();
